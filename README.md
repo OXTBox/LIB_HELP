@@ -21,7 +21,7 @@ The window floats over the program. At the left is an index of every page, with 
 |---|---|
 | `livecode/lib_help.livecodescript` | the library; how a help file is written is at its top |
 | `catalog.tsv` | which program's help is where, and what opens it |
-| `tests/check_catalog.py` | checks that those files exist |
+| `tests/run_tests.py` | checks that those files exist |
 
 **A program's help file stays with the program**, so the two change together. This folder holds the way of showing it, and the list.
 
