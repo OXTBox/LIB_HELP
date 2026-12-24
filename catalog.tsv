@@ -1,0 +1,4 @@
+# LIB_HELP: where every program's help is. One row a program; tab between columns. tests/check_catalog.py checks that the files exist.
+program	format	file	opened_by
+BitEditor	lib_help	LIB_BIT/editor/help/topics.txt	Help > Help Index (Ed.Help in LIB_BIT/editor/livecode/editor_stack.livecodescript)
+BitEditor, for an AI	text	LIB_BIT/editor/help/ai_words.txt	Help > Copy how to connect names it
